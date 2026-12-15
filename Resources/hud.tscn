@@ -1,0 +1,75 @@
+[gd_scene load_steps=6 format=3 uid="uid://c01yyw7mm52n6"]
+
+[ext_resource type="Texture2D" uid="uid://cjajk7hk8c6xa" path="res://Images/hud_coin.png" id="1_f5qh4"]
+[ext_resource type="Script" uid="uid://coqnnob15w2bv" path="res://Resources/hud.gd" id="1_gdp7d"]
+[ext_resource type="FontFile" uid="uid://5cx5fkb7ypsj" path="res://Assets/Fonts/undertale-deltarune-text-font-extended.ttf" id="3_nggog"]
+[ext_resource type="Texture2D" uid="uid://cwhy8us85frph" path="res://Images/pixel-heart-2779422_1280.png" id="4_nggog"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u37uf"]
+bg_color = Color(0, 0, 0, 0.33333334)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_gdp7d")
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = 12.0
+offset_top = 24.0
+offset_right = 270.0
+offset_bottom = 106.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_u37uf")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 39.0
+offset_top = 30.0
+offset_right = 105.0
+offset_bottom = 96.0
+texture = ExtResource("1_f5qh4")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="."]
+offset_left = 112.0
+offset_top = 35.0
+offset_right = 158.0
+offset_bottom = 106.0
+theme_override_fonts/font = ExtResource("3_nggog")
+theme_override_font_sizes/font_size = 35
+text = "X"
+
+[node name="CoinsLabel" type="Label" parent="."]
+offset_left = 166.0
+offset_top = 25.0
+offset_right = 226.0
+offset_bottom = 115.0
+theme_override_fonts/font = ExtResource("3_nggog")
+theme_override_font_sizes/font_size = 45
+text = "XX"
+
+[node name="Hearts" type="Node3D" parent="."]
+
+[node name="Heart3" type="TextureRect" parent="Hearts"]
+offset_left = 1112.0
+offset_right = 1150.0
+offset_bottom = 37.0
+texture = ExtResource("4_nggog")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Heart2" type="TextureRect" parent="Hearts"]
+offset_left = 1077.0
+offset_right = 1115.0
+offset_bottom = 37.0
+texture = ExtResource("4_nggog")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Heart1" type="TextureRect" parent="Hearts"]
+offset_left = 1042.0
+offset_right = 1080.0
+offset_bottom = 37.0
+texture = ExtResource("4_nggog")
+expand_mode = 1
+stretch_mode = 4

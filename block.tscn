@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cducrc6dbxh88"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qncar"]
+albedo_color = Color(0.65688974, 0.5726959, 0.27891284, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qncar"]
+material = SubResource("StandardMaterial3D_qncar")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qncar"]
+
+[node name="Block" type="RigidBody3D"]
+collision_layer = 4
+collision_mask = 3
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_qncar")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_qncar")

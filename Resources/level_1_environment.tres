@@ -1,0 +1,20 @@
+[gd_resource type="Environment" load_steps=3 format=3 uid="uid://ceshru0x2hqld"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hn12h"]
+sky_top_color = Color(0.1511411, 0.48373955, 0.64627075, 1)
+sky_horizon_color = Color(0.7607843, 0.62352943, 0.5294118, 1)
+sky_curve = 0.06306723
+ground_bottom_color = Color(0.26474452, 0.4913389, 0.23463473, 1)
+ground_horizon_color = Color(0.7607843, 0.62352943, 0.5294118, 1)
+ground_curve = 0.013195085
+
+[sub_resource type="Sky" id="Sky_ihfcg"]
+sky_material = SubResource("ProceduralSkyMaterial_hn12h")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_ihfcg")
+ambient_light_color = Color(0.88, 0.86812, 0.8536, 1)
+ambient_light_sky_contribution = 0.71
+ssr_enabled = true
+ssao_enabled = true
